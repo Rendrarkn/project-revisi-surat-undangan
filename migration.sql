@@ -1,0 +1,1 @@
+ALTER TABLE surat_undangan ADD COLUMN gambar VARCHAR(255);
